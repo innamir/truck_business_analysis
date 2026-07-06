@@ -1,0 +1,4 @@
+.env
+.DS_Store
+ukrainian_freight_csv/
+.ipynb_checkpoints/
