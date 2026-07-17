@@ -36,7 +36,7 @@ SQL-запити для перевірок збережені у файлі `sql
 | Перевищення обсягу паливного контракту | 0 | Passed | Використані літри не перевищують закуплений обсяг пального |
 | Зменшення odometer | 0 | Passed | Значення одометра зростають у межах кожного трака |
 | Cancelled trips | 32 | Reviewed | Виключаються з `revenue` та profitability KPI |
-| Strict weight-band rate gaps | 701 | Reviewed | Пов’язані з overweight local trips, що перевищують верхні тарифні weight bands |
+| Strict weight-band rate gaps | 83 | Reviewed | Пов’язані з overweight local trips, що перевищують верхні тарифні weight bands |
 | Trips without client/date/distance rate | 0 | Passed | Усі нескасовані поїздки мають доступний тариф за клієнтом, датою та дистанцією |
 
 ---
